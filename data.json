@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:58 UTC",
+ "updated": "2026-11-29 15:55 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 52 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -7167,28 +7167,6 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-11-30",
-   "time": "06:00",
-   "home": "Zhang Shuai",
-   "away": "Darya Astakhova",
-   "p": [
-    0.441,
-    0.559
-   ],
-   "pick": 1,
-   "elo": [
-    1458,
-    1499
-   ],
-   "n": [
-    14,
-    12
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
    "time": "10:00",
    "home": "Valentina Ryser",
    "away": "Elena Pridankina",
@@ -7226,6 +7204,28 @@
    "n": [
     0,
     0
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "13:00",
+   "home": "Zhang Shuai",
+   "away": "Darya Astakhova",
+   "p": [
+    0.441,
+    0.559
+   ],
+   "pick": 1,
+   "elo": [
+    1458,
+    1499
+   ],
+   "n": [
+    14,
+    12
    ],
    "value": []
   },
