@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 17:54 UTC",
+ "updated": "2026-11-29 20:01 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 52 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260202-20260211",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 17 partidos (3930 resultados usados)",
+  "WTA: 16 partidos (3931 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -4235,28 +4235,6 @@
      -0.203
     ]
    }
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-29",
-   "time": "17:10",
-   "home": "Guiomar Maristany Zuleta De Reales",
-   "away": "Veronika Erjavec",
-   "p": [
-    0.679,
-    0.321
-   ],
-   "pick": 0,
-   "elo": [
-    1650,
-    1520
-   ],
-   "n": [
-    25,
-    19
-   ],
-   "value": []
   },
   {
    "league": "Ligue 1",
