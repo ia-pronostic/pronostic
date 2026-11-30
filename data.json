@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 10:32 UTC",
+ "updated": "2026-11-30 12:12 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 8 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260203-20260212",
   "ATP: 0 partidos (2133 resultados usados)",
-  "WTA: 31 partidos (3454 resultados usados)",
+  "WTA: 30 partidos (3455 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -24,29 +24,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-11-30",
-   "time": "11:15",
-   "home": "Jenny Lim",
-   "away": "Sarah Iliev",
-   "p": [
-    0.5,
-    0.5
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1500
-   ],
-   "n": [
-    0,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
-   "time": "13:00",
+   "time": "13:05",
    "home": "Zhang Shuai",
    "away": "Darya Astakhova",
    "p": [
