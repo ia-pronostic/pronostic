@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 13:30 UTC",
+ "updated": "2026-11-30 15:17 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 8 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -46,51 +46,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-11-30",
-   "time": "16:00",
-   "home": "Jessika Ponchet",
-   "away": "Darya Khamutsianskaya",
-   "p": [
-    0.442,
-    0.558
-   ],
-   "pick": 1,
-   "elo": [
-    1500,
-    1540
-   ],
-   "n": [
-    0,
-    9
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
-   "time": "16:00",
-   "home": "Ana Isabel Martin Morales",
-   "away": "Alexandra Osborne",
-   "p": [
-    0.608,
-    0.392
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1424
-   ],
-   "n": [
-    0,
-    5
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
-   "time": "16:00",
+   "time": "16:05",
    "home": "Tania Varela",
    "away": "Marie Vogt",
    "p": [
@@ -112,7 +68,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-11-30",
-   "time": "16:00",
+   "time": "16:05",
    "home": "Rafaella Bernal",
    "away": "Fernanda Labrana",
    "p": [
@@ -127,6 +83,50 @@
    "n": [
     0,
     5
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "16:10",
+   "home": "Ana Isabel Martin Morales",
+   "away": "Alexandra Osborne",
+   "p": [
+    0.608,
+    0.392
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1424
+   ],
+   "n": [
+    0,
+    5
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "16:25",
+   "home": "Jessika Ponchet",
+   "away": "Darya Khamutsianskaya",
+   "p": [
+    0.442,
+    0.558
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1540
+   ],
+   "n": [
+    0,
+    9
    ],
    "value": []
   },
