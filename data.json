@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:17 UTC",
+ "updated": "2026-11-30 20:14 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 8 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260203-20260212",
   "ATP: 0 partidos (2133 resultados usados)",
-  "WTA: 22 partidos (3465 resultados usados)",
+  "WTA: 23 partidos (3464 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -181,6 +181,28 @@
      -0.018
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "17:10",
+   "home": "Martina Colmegna",
+   "away": "Zhibek Kulambayeva",
+   "p": [
+    0.511,
+    0.489
+   ],
+   "pick": 0,
+   "elo": [
+    1490,
+    1482
+   ],
+   "n": [
+    7,
+    13
+   ],
+   "value": []
   },
   {
    "league": "Serie A",
@@ -508,7 +530,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-11-30",
-   "time": "20:20",
+   "time": "20:25",
    "home": "Teodora Kostovic",
    "away": "Manon Leonard",
    "p": [
@@ -684,50 +706,6 @@
      0.177
     ]
    }
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
-   "time": "20:40",
-   "home": "Laura Pigossi",
-   "away": "Valentina Vargas",
-   "p": [
-    0.377,
-    0.623
-   ],
-   "pick": 1,
-   "elo": [
-    1413,
-    1500
-   ],
-   "n": [
-    10,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-11-30",
-   "time": "20:40",
-   "home": "Carolina Alves",
-   "away": "Aran Teixido Garcia",
-   "p": [
-    0.493,
-    0.507
-   ],
-   "pick": 1,
-   "elo": [
-    1481,
-    1486
-   ],
-   "n": [
-    8,
-    7
-   ],
-   "value": []
   },
   {
    "league": "Serie A",
@@ -1055,6 +1033,28 @@
    }
   },
   {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "21:10",
+   "home": "Laura Pigossi",
+   "away": "Valentina Vargas",
+   "p": [
+    0.377,
+    0.623
+   ],
+   "pick": 1,
+   "elo": [
+    1413,
+    1500
+   ],
+   "n": [
+    10,
+    0
+   ],
+   "value": []
+  },
+  {
    "league": "Primeira Liga",
    "date": "2026-11-30",
    "time": "21:15",
@@ -1368,6 +1368,28 @@
      -0.005
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-11-30",
+   "time": "21:30",
+   "home": "Carolina Alves",
+   "away": "Aran Teixido Garcia",
+   "p": [
+    0.493,
+    0.507
+   ],
+   "pick": 1,
+   "elo": [
+    1481,
+    1486
+   ],
+   "n": [
+    8,
+    7
+   ],
+   "value": []
   },
   {
    "cat": "tenis",
