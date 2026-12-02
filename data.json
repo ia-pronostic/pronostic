@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 02:19 UTC",
+ "updated": "2026-12-02 10:41 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 17 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -24,7 +24,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-02",
-   "time": "10:30",
+   "time": "10:35",
    "home": "Mariam Bolkvadze",
    "away": "Veronika Podrez",
    "p": [
