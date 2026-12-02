@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 10:41 UTC",
+ "updated": "2026-12-02 15:32 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 17 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,54 +16,10 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260205-20260214",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 16 partidos (3965 resultados usados)",
+  "WTA: 14 partidos (3967 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-02",
-   "time": "10:35",
-   "home": "Mariam Bolkvadze",
-   "away": "Veronika Podrez",
-   "p": [
-    0.586,
-    0.414
-   ],
-   "pick": 0,
-   "elo": [
-    1569,
-    1508
-   ],
-   "n": [
-    13,
-    11
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-02",
-   "time": "12:00",
-   "home": "Diana Martynov",
-   "away": "Katarina Zavatska",
-   "p": [
-    0.485,
-    0.515
-   ],
-   "pick": 1,
-   "elo": [
-    1484,
-    1494
-   ],
-   "n": [
-    7,
-    9
-   ],
-   "value": []
-  },
   {
    "cat": "tenis",
    "league": "WTA",
@@ -90,7 +46,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-02",
-   "time": "15:30",
+   "time": "16:30",
    "home": "Greet Minnen",
    "away": "Sonay Kartal",
    "p": [
@@ -2837,28 +2793,6 @@
    "league": "WTA",
    "date": "2026-12-03",
    "time": "06:00",
-   "home": "Aliona Falei",
-   "away": "Elsa Jacquemot",
-   "p": [
-    0.535,
-    0.465
-   ],
-   "pick": 0,
-   "elo": [
-    1549,
-    1525
-   ],
-   "n": [
-    18,
-    28
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-03",
-   "time": "06:00",
    "home": "Mina Hodzic",
    "away": "Oceane Dodin",
    "p": [
@@ -2873,6 +2807,28 @@
    "n": [
     14,
     10
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-03",
+   "time": "06:00",
+   "home": "Aliona Falei",
+   "away": "Elsa Jacquemot",
+   "p": [
+    0.535,
+    0.465
+   ],
+   "pick": 0,
+   "elo": [
+    1549,
+    1525
+   ],
+   "n": [
+    18,
+    28
    ],
    "value": []
   },
