@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:12 UTC",
+ "updated": "2026-12-03 22:51 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 1 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260206-20260215",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 5 partidos (3982 resultados usados)",
+  "WTA: 5 partidos (3983 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -186,28 +186,6 @@
   {
    "cat": "tenis",
    "league": "WTA",
-   "date": "2026-12-03",
-   "time": "21:10",
-   "home": "Aliona Falei",
-   "away": "Elsa Jacquemot",
-   "p": [
-    0.535,
-    0.465
-   ],
-   "pick": 0,
-   "elo": [
-    1549,
-    1525
-   ],
-   "n": [
-    18,
-    28
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
    "date": "2026-12-04",
    "time": "06:00",
    "home": "Ipek Oz",
@@ -246,6 +224,28 @@
    "n": [
     16,
     15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "home": "Elena Pridankina",
+   "away": "Aliona Falei",
+   "p": [
+    0.498,
+    0.502
+   ],
+   "pick": 1,
+   "elo": [
+    1563,
+    1564
+   ],
+   "n": [
+    28,
+    19
    ],
    "value": []
   },
