@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 15:19 UTC",
+ "updated": "2026-12-04 17:14 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 110 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260207-20260216",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 7 partidos (3984 resultados usados)",
+  "WTA: 8 partidos (3983 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -24,7 +24,29 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-04",
-   "time": "16:05",
+   "time": "14:00",
+   "home": "Zhang Shuai",
+   "away": "Mina Hodzic",
+   "p": [
+    0.481,
+    0.519
+   ],
+   "pick": 1,
+   "elo": [
+    1494,
+    1507
+   ],
+   "n": [
+    16,
+    15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
    "home": "Elena Pridankina",
    "away": "Aliona Falei",
    "p": [
@@ -46,7 +68,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-04",
-   "time": "16:05",
+   "time": "16:00",
    "home": "Anastasia Zolotareva",
    "away": "Valeriya Strakhova",
    "p": [
@@ -68,29 +90,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-04",
-   "time": "16:05",
-   "home": "Darja Semenistaja",
-   "away": "Diletta Cherubini",
-   "p": [
-    0.41,
-    0.59
-   ],
-   "pick": 1,
-   "elo": [
-    1455,
-    1518
-   ],
-   "n": [
-    19,
-    9
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-04",
-   "time": "16:10",
+   "time": "16:00",
    "home": "Marie Vogt",
    "away": "Laura Pigossi",
    "p": [
@@ -105,6 +105,28 @@
    "n": [
     7,
     13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "home": "Darja Semenistaja",
+   "away": "Diletta Cherubini",
+   "p": [
+    0.41,
+    0.59
+   ],
+   "pick": 1,
+   "elo": [
+    1455,
+    1518
+   ],
+   "n": [
+    19,
+    9
    ],
    "value": []
   },
