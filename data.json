@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 18:10 UTC",
+ "updated": "2026-12-04 19:17 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 110 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260207-20260216",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 5 partidos (3986 resultados usados)",
+  "WTA: 7 partidos (3984 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -68,7 +68,51 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-04",
-   "time": "17:35",
+   "time": "16:05",
+   "home": "Darja Semenistaja",
+   "away": "Diletta Cherubini",
+   "p": [
+    0.41,
+    0.59
+   ],
+   "pick": 1,
+   "elo": [
+    1455,
+    1518
+   ],
+   "n": [
+    19,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:25",
+   "home": "Marie Vogt",
+   "away": "Laura Pigossi",
+   "p": [
+    0.638,
+    0.362
+   ],
+   "pick": 0,
+   "elo": [
+    1543,
+    1444
+   ],
+   "n": [
+    7,
+    13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "17:30",
    "home": "Ipek Oz",
    "away": "Julia Riera",
    "p": [
