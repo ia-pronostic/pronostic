@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03 22:51 UTC",
+ "updated": "2026-12-04 01:21 UTC",
  "info": [
-  "Ligas nacionales (football-data.co.uk): 1 partidos en el rango",
+  "Ligas nacionales (football-data.co.uk): 0 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Europa League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Conference League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -14,197 +14,12 @@
   "Clasificación Mundial (UEFA): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Clasificación Mundial (CONMEBOL): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Selecciones: 0 partidos (0 resultados usados)",
-  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260206-20260215",
+  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260207-20260216",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 5 partidos (3983 resultados usados)",
+  "WTA: 8 partidos (3983 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "league": "Premier League",
-   "date": "2026-12-03",
-   "time": "21:00",
-   "home": "Tottenham",
-   "away": "Fulham",
-   "p": [
-    0.414,
-    0.297,
-    0.289
-   ],
-   "pick": 0,
-   "goals": {
-    "exp": 2.09,
-    "o25": 0.349,
-    "btts": 0.416
-   },
-   "tbl": {
-    "goles": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.689,
-      0.326,
-      0.114
-     ],
-     "a": [
-      0.604,
-      0.237,
-      0.067
-     ],
-     "tl": [
-      1.5,
-      2.5,
-      3.5
-     ],
-     "t": [
-      0.619,
-      0.349,
-      0.16
-     ]
-    },
-    "remates": {
-     "lines": [
-      1.5,
-      2.5,
-      3.5,
-      4.5
-     ],
-     "h": [
-      0.941,
-      0.831,
-      0.665,
-      0.476
-     ],
-     "a": [
-      0.818,
-      0.603,
-      0.38,
-      0.205
-     ],
-     "tl": [
-      6.5,
-      8.5,
-      10.5
-     ],
-     "t": [
-      0.644,
-      0.36,
-      0.152
-     ]
-    },
-    "tarjetas": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.732,
-      0.38,
-      0.147
-     ],
-     "a": [
-      0.87,
-      0.605,
-      0.334
-     ],
-     "tl": [
-      2.5,
-      3.5,
-      4.5
-     ],
-     "t": [
-      0.652,
-      0.433,
-      0.248
-     ]
-    }
-   },
-   "sot": {
-    "home": 4.5,
-    "away": 3.1,
-    "o85": 0.36
-   },
-   "cards": {
-    "home": 1.3,
-    "away": 2.0,
-    "o35": 0.433,
-    "o45": 0.248
-   },
-   "odds": {
-    "books": {
-     "Bet365": [
-      1.73,
-      3.6,
-      5.0
-     ],
-     "Betway": [
-      1.75,
-      3.9,
-      4.33
-     ]
-    },
-    "best": [
-     1.75,
-     4.0,
-     5.0
-    ],
-    "ev": [
-     -0.276,
-     0.188,
-     0.446
-    ]
-   },
-   "value": [
-    1,
-    2
-   ],
-   "ou": {
-    "books": {
-     "Bet365": [
-      1.73,
-      2.1
-     ],
-     "BFE": [
-      1.83,
-      2.16
-     ]
-    },
-    "best": [
-     1.83,
-     2.16
-    ],
-    "ev": [
-     -0.361,
-     0.406
-    ]
-   }
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-04",
-   "time": "06:00",
-   "home": "Ipek Oz",
-   "away": "Julia Riera",
-   "p": [
-    0.41,
-    0.59
-   ],
-   "pick": 1,
-   "elo": [
-    1522,
-    1586
-   ],
-   "n": [
-    11,
-    28
-   ],
-   "value": []
-  },
   {
    "cat": "tenis",
    "league": "WTA",
@@ -246,6 +61,94 @@
    "n": [
     28,
     19
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "home": "Anastasia Zolotareva",
+   "away": "Valeriya Strakhova",
+   "p": [
+    0.415,
+    0.585
+   ],
+   "pick": 1,
+   "elo": [
+    1505,
+    1564
+   ],
+   "n": [
+    6,
+    13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "home": "Marie Vogt",
+   "away": "Laura Pigossi",
+   "p": [
+    0.638,
+    0.362
+   ],
+   "pick": 0,
+   "elo": [
+    1543,
+    1444
+   ],
+   "n": [
+    7,
+    13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "home": "Darja Semenistaja",
+   "away": "Diletta Cherubini",
+   "p": [
+    0.41,
+    0.59
+   ],
+   "pick": 1,
+   "elo": [
+    1455,
+    1518
+   ],
+   "n": [
+    19,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "home": "Ipek Oz",
+   "away": "Julia Riera",
+   "p": [
+    0.41,
+    0.59
+   ],
+   "pick": 1,
+   "elo": [
+    1522,
+    1586
+   ],
+   "n": [
+    11,
+    28
    ],
    "value": []
   },
