@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 00:01 UTC",
+ "updated": "2026-12-05 01:34 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 102 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,54 +16,10 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260208-20260217",
   "ATP: 0 partidos (2611 resultados usados)",
-  "WTA: 3 partidos (3990 resultados usados)",
+  "WTA: 4 partidos (3991 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-05",
-   "time": "06:00",
-   "home": "Ipek Oz",
-   "away": "Laura Pigossi",
-   "p": [
-    0.608,
-    0.392
-   ],
-   "pick": 0,
-   "elo": [
-    1541,
-    1465
-   ],
-   "n": [
-    12,
-    14
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-05",
-   "time": "06:00",
-   "home": "Anastasia Zolotareva",
-   "away": "Darja Semenistaja",
-   "p": [
-    0.571,
-    0.429
-   ],
-   "pick": 0,
-   "elo": [
-    1523,
-    1474
-   ],
-   "n": [
-    7,
-    20
-   ],
-   "value": []
-  },
   {
    "league": "Süper Lig",
    "date": "2026-12-05",
@@ -5428,6 +5384,50 @@
    }
   },
   {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "home": "Teodora Kostovic",
+   "away": "Clara Burel",
+   "p": [
+    0.341,
+    0.659
+   ],
+   "pick": 1,
+   "elo": [
+    1590,
+    1705
+   ],
+   "n": [
+    28,
+    26
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "home": "Ipek Oz",
+   "away": "Laura Pigossi",
+   "p": [
+    0.608,
+    0.392
+   ],
+   "pick": 0,
+   "elo": [
+    1541,
+    1465
+   ],
+   "n": [
+    12,
+    14
+   ],
+   "value": []
+  },
+  {
    "league": "Süper Lig",
    "date": "2026-12-05",
    "time": "17:00",
@@ -5913,6 +5913,28 @@
      0.174
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "home": "Anastasia Zolotareva",
+   "away": "Darja Semenistaja",
+   "p": [
+    0.571,
+    0.429
+   ],
+   "pick": 0,
+   "elo": [
+    1523,
+    1474
+   ],
+   "n": [
+    7,
+    20
+   ],
+   "value": []
   },
   {
    "league": "Bundesliga",
