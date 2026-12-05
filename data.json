@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 01:34 UTC",
+ "updated": "2026-12-05 15:55 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 102 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -1644,7 +1644,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-05",
-   "time": "15:00",
+   "time": "15:20",
    "home": "Zhang Shuai",
    "away": "Aliona Falei",
    "p": [
