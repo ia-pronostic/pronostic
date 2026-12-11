@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 14:26 UTC",
+ "updated": "2026-12-11 07:36 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 0 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -14,8 +14,8 @@
   "Clasificación Mundial (UEFA): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Clasificación Mundial (CONMEBOL): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Selecciones: 0 partidos (0 resultados usados)",
-  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260213-20260222",
-  "ATP: 7 partidos (2138 resultados usados)",
+  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260214-20260223",
+  "ATP: 4 partidos (2141 resultados usados)",
   "WTA: 0 partidos (3448 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
@@ -23,154 +23,88 @@
   {
    "cat": "tenis",
    "league": "ATP",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "home": "Jan Kumstat",
-   "away": "Moise Kouame",
-   "p": [
-    0.573,
-    0.427
-   ],
-   "pick": 0,
-   "elo": [
-    1504,
-    1453
-   ],
-   "n": [
-    2,
-    8
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "home": "Joel Josef Schwaerzler",
-   "away": "Federico Cina",
-   "p": [
-    0.348,
-    0.652
-   ],
-   "pick": 1,
-   "elo": [
-    1427,
-    1537
-   ],
-   "n": [
-    7,
-    21
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "home": "Darwin Blanch",
-   "away": "Martin Landaluce",
-   "p": [
-    0.572,
-    0.428
-   ],
-   "pick": 0,
-   "elo": [
-    1466,
-    1416
-   ],
-   "n": [
-    5,
-    13
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
    "date": "2026-12-11",
-   "time": "06:00",
-   "home": "Federico Cina",
-   "away": "Martin Landaluce",
-   "p": [
-    0.667,
-    0.333
-   ],
-   "pick": 0,
-   "elo": [
-    1537,
-    1416
-   ],
-   "n": [
-    21,
-    13
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2026-12-11",
-   "time": "06:00",
-   "home": "Joel Josef Schwaerzler",
-   "away": "Darwin Blanch",
-   "p": [
-    0.444,
-    0.556
-   ],
-   "pick": 1,
-   "elo": [
-    1427,
-    1466
-   ],
-   "n": [
-    7,
-    5
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2026-12-11",
-   "time": "06:00",
-   "home": "Rei Sakamoto",
-   "away": "Moise Kouame",
-   "p": [
-    0.665,
-    0.335
-   ],
-   "pick": 0,
-   "elo": [
-    1572,
-    1453
-   ],
-   "n": [
-    16,
-    8
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2026-12-11",
-   "time": "06:00",
+   "time": "14:00",
    "home": "Pierluigi Basile",
    "away": "Jan Kumstat",
    "p": [
-    0.45,
-    0.55
+    0.43,
+    0.57
    ],
    "pick": 1,
    "elo": [
     1469,
-    1504
+    1517
    ],
    "n": [
     2,
-    2
+    3
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "home": "Rei Sakamoto",
+   "away": "Moise Kouame",
+   "p": [
+    0.682,
+    0.318
+   ],
+   "pick": 0,
+   "elo": [
+    1572,
+    1439
+   ],
+   "n": [
+    16,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "home": "Federico Cina",
+   "away": "Martin Landaluce",
+   "p": [
+    0.615,
+    0.385
+   ],
+   "pick": 0,
+   "elo": [
+    1516,
+    1434
+   ],
+   "n": [
+    22,
+    14
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "home": "Joel Josef Schwaerzler",
+   "away": "Darwin Blanch",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1448,
+    1448
+   ],
+   "n": [
+    8,
+    6
    ],
    "value": []
   }
