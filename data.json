@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 01:30 UTC",
+ "updated": "2026-12-12 16:53 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 108 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260215-20260224",
   "ATP: 2 partidos (2145 resultados usados)",
-  "WTA: 0 partidos (3448 resultados usados)",
+  "WTA: 4 partidos (3448 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -8806,6 +8806,28 @@
    }
   },
   {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-13",
+   "time": "10:30",
+   "home": "Min Liu",
+   "away": "Aneta Kucmova",
+   "p": [
+    0.484,
+    0.516
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1511
+   ],
+   "n": [
+    0,
+    5
+   ],
+   "value": []
+  },
+  {
    "league": "Süper Lig",
    "date": "2026-12-13",
    "time": "11:30",
@@ -8966,6 +8988,28 @@
      0.341
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "home": "Liv Boulard",
+   "away": "Mina Hodzic",
+   "p": [
+    0.491,
+    0.509
+   ],
+   "pick": 1,
+   "elo": [
+    1485,
+    1491
+   ],
+   "n": [
+    1,
+    16
+   ],
+   "value": []
   },
   {
    "league": "Eredivisie",
@@ -9454,6 +9498,28 @@
      0.251
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-13",
+   "time": "13:30",
+   "home": "Ekaterina Kazionova",
+   "away": "Aneta Laboutkova",
+   "p": [
+    0.499,
+    0.501
+   ],
+   "pick": 1,
+   "elo": [
+    1456,
+    1456
+   ],
+   "n": [
+    5,
+    7
+   ],
+   "value": []
   },
   {
    "league": "LaLiga",
@@ -11398,6 +11464,28 @@
      0.058
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "home": "Tina Nadine Smith",
+   "away": "Diana Martynov",
+   "p": [
+    0.562,
+    0.438
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1456
+   ],
+   "n": [
+    0,
+    5
+   ],
+   "value": []
   },
   {
    "league": "Bundesliga",
