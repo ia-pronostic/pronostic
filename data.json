@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:57 UTC",
+ "updated": "2026-12-16 23:02 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 1 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,32 +16,10 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260219-20260228",
   "ATP: 0 partidos (2109 resultados usados)",
-  "WTA: 7 partidos (3467 resultados usados)",
+  "WTA: 7 partidos (3470 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "16:45",
-   "home": "Jessika Ponchet",
-   "away": "Amandine Monnot",
-   "p": [
-    0.551,
-    0.449
-   ],
-   "pick": 0,
-   "elo": [
-    1503,
-    1468
-   ],
-   "n": [
-    2,
-    2
-   ],
-   "value": []
-  },
   {
    "league": "Super League griega",
    "date": "2026-12-16",
@@ -49,15 +27,15 @@
    "home": "Atromitos",
    "away": "AEK",
    "p": [
-    0.235,
-    0.253,
-    0.512
+    0.154,
+    0.214,
+    0.632
    ],
    "pick": 2,
    "goals": {
-    "exp": 2.55,
-    "o25": 0.469,
-    "btts": 0.494
+    "exp": 2.74,
+    "o25": 0.517,
+    "btts": 0.479
    },
    "tbl": {
     "goles": {
@@ -67,14 +45,14 @@
       2.5
      ],
      "h": [
-      0.624,
-      0.256,
-      0.076
+      0.561,
+      0.199,
+      0.051
      ],
      "a": [
-      0.792,
-      0.466,
-      0.209
+      0.853,
+      0.572,
+      0.301
      ],
      "tl": [
       1.5,
@@ -82,9 +60,9 @@
       3.5
      ],
      "t": [
-      0.723,
-      0.469,
-      0.253
+      0.759,
+      0.517,
+      0.295
      ]
     },
     "remates": {
@@ -95,16 +73,16 @@
       4.5
      ],
      "h": [
-      0.806,
-      0.585,
-      0.361,
-      0.191
+      0.942,
+      0.834,
+      0.669,
+      0.48
      ],
      "a": [
-      0.921,
-      0.789,
-      0.603,
-      0.409
+      0.995,
+      0.977,
+      0.935,
+      0.857
      ],
      "tl": [
       6.5,
@@ -112,9 +90,9 @@
       10.5
      ],
      "t": [
-      0.584,
-      0.301,
-      0.115
+      0.952,
+      0.84,
+      0.645
      ]
     },
     "tarjetas": {
@@ -124,14 +102,14 @@
       2.5
      ],
      "h": [
-      0.903,
-      0.676,
-      0.412
+      0.95,
+      0.799,
+      0.575
      ],
      "a": [
-      0.94,
-      0.773,
-      0.536
+      0.954,
+      0.813,
+      0.595
      ],
      "tl": [
       2.5,
@@ -139,22 +117,22 @@
       4.5
      ],
      "t": [
-      0.888,
-      0.756,
-      0.586
+      0.941,
+      0.855,
+      0.725
      ]
     }
    },
    "sot": {
-    "home": 3.0,
-    "away": 4.2,
-    "o85": 0.301
+    "home": 4.6,
+    "away": 7.4,
+    "o85": 0.84
    },
    "cards": {
-    "home": 2.3,
-    "away": 2.8,
-    "o35": 0.756,
-    "o45": 0.586
+    "home": 3.0,
+    "away": 3.1,
+    "o35": 0.855,
+    "o45": 0.725
    },
    "odds": {
     "books": {
@@ -175,15 +153,12 @@
      1.51
     ],
     "ev": [
-     0.506,
-     0.138,
-     -0.227
+     -0.014,
+     -0.036,
+     -0.046
     ]
    },
-   "value": [
-    0,
-    1
-   ],
+   "value": [],
    "ou": {
     "books": {
      "Bet365": [
@@ -200,54 +175,10 @@
      2.22
     ],
     "ev": [
-     -0.184,
-     0.179
+     -0.1,
+     0.072
     ]
    }
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "home": "Liv Boulard",
-   "away": "Lisa Pigato",
-   "p": [
-    0.428,
-    0.572
-   ],
-   "pick": 1,
-   "elo": [
-    1518,
-    1568
-   ],
-   "n": [
-    3,
-    13
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "home": "Maria Timofeeva",
-   "away": "Greet Minnen",
-   "p": [
-    0.619,
-    0.381
-   ],
-   "pick": 0,
-   "elo": [
-    1578,
-    1494
-   ],
-   "n": [
-    21,
-    5
-   ],
-   "value": []
   },
   {
    "cat": "tenis",
@@ -319,6 +250,28 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-17",
+   "time": "14:00",
+   "home": "Anna-Lena Friedsam",
+   "away": "Jessika Ponchet",
+   "p": [
+    0.483,
+    0.517
+   ],
+   "pick": 1,
+   "elo": [
+    1506,
+    1518
+   ],
+   "n": [
+    10,
+    3
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-17",
    "time": "15:30",
    "home": "Mia Ristic",
    "away": "Ekaterina Alexandrova",
@@ -334,6 +287,50 @@
    "n": [
     18,
     22
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "home": "Sara Sorribes Tormo",
+   "away": "Alice Tubello",
+   "p": [
+    0.351,
+    0.649
+   ],
+   "pick": 1,
+   "elo": [
+    1495,
+    1601
+   ],
+   "n": [
+    17,
+    21
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-18",
+   "time": "06:00",
+   "home": "Greet Minnen",
+   "away": "Lisa Pigato",
+   "p": [
+    0.403,
+    0.597
+   ],
+   "pick": 1,
+   "elo": [
+    1514,
+    1582
+   ],
+   "n": [
+    6,
+    14
    ],
    "value": []
   }
