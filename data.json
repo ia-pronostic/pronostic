@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 04:18 UTC",
+ "updated": "2026-12-16 15:57 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 1 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -16,7 +16,7 @@
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260219-20260228",
   "ATP: 0 partidos (2109 resultados usados)",
-  "WTA: 9 partidos (3464 resultados usados)",
+  "WTA: 7 partidos (3467 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -24,73 +24,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-16",
-   "time": "10:00",
-   "home": "Vendula Valdmannova",
-   "away": "Tina Nadine Smith",
-   "p": [
-    0.516,
-    0.484
-   ],
-   "pick": 0,
-   "elo": [
-    1525,
-    1514
-   ],
-   "n": [
-    15,
-    1
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "11:30",
-   "home": "Julia Avdeeva",
-   "away": "Zhang Shuai",
-   "p": [
-    0.435,
-    0.565
-   ],
-   "pick": 1,
-   "elo": [
-    1447,
-    1493
-   ],
-   "n": [
-    6,
-    16
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "13:00",
-   "home": "Elsa Jacquemot",
-   "away": "Sara Sorribes Tormo",
-   "p": [
-    0.556,
-    0.444
-   ],
-   "pick": 0,
-   "elo": [
-    1516,
-    1477
-   ],
-   "n": [
-    27,
-    16
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "14:30",
+   "time": "16:45",
    "home": "Jessika Ponchet",
    "away": "Amandine Monnot",
    "p": [
@@ -105,28 +39,6 @@
    "n": [
     2,
     2
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "home": "Liv Boulard",
-   "away": "Lisa Pigato",
-   "p": [
-    0.428,
-    0.572
-   ],
-   "pick": 1,
-   "elo": [
-    1518,
-    1568
-   ],
-   "n": [
-    3,
-    13
    ],
    "value": []
   },
@@ -297,7 +209,29 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-16",
-   "time": "19:00",
+   "time": "18:30",
+   "home": "Liv Boulard",
+   "away": "Lisa Pigato",
+   "p": [
+    0.428,
+    0.572
+   ],
+   "pick": 1,
+   "elo": [
+    1518,
+    1568
+   ],
+   "n": [
+    3,
+    13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-16",
+   "time": "19:30",
    "home": "Maria Timofeeva",
    "away": "Greet Minnen",
    "p": [
@@ -319,29 +253,7 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-17",
-   "time": "06:00",
-   "home": "Jenny Lim",
-   "away": "Aneta Kucmova",
-   "p": [
-    0.445,
-    0.555
-   ],
-   "pick": 1,
-   "elo": [
-    1505,
-    1543
-   ],
-   "n": [
-    2,
-    7
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2026-12-17",
-   "time": "06:00",
+   "time": "10:00",
    "home": "Ekaterine Gorgodze",
    "away": "Joanna Garland",
    "p": [
@@ -363,7 +275,51 @@
    "cat": "tenis",
    "league": "WTA",
    "date": "2026-12-17",
-   "time": "06:00",
+   "time": "11:30",
+   "home": "Vendula Valdmannova",
+   "away": "Zhang Shuai",
+   "p": [
+    0.549,
+    0.451
+   ],
+   "pick": 0,
+   "elo": [
+    1541,
+    1507
+   ],
+   "n": [
+    16,
+    17
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-17",
+   "time": "12:30",
+   "home": "Jenny Lim",
+   "away": "Aneta Kucmova",
+   "p": [
+    0.445,
+    0.555
+   ],
+   "pick": 1,
+   "elo": [
+    1505,
+    1543
+   ],
+   "n": [
+    2,
+    7
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2026-12-17",
+   "time": "15:30",
    "home": "Mia Ristic",
    "away": "Ekaterina Alexandrova",
    "p": [
