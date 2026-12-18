@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:11 UTC",
+ "updated": "2026-12-18 00:31 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 0 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -14,9 +14,9 @@
   "Clasificación Mundial (UEFA): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Clasificación Mundial (CONMEBOL): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Selecciones: 0 partidos (0 resultados usados)",
-  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260220-20260301",
+  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260221-20260302",
   "ATP: 0 partidos (2000 resultados usados)",
-  "WTA: 4 partidos (3247 resultados usados)",
+  "WTA: 4 partidos (3198 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
@@ -50,13 +50,13 @@
    "home": "Jessika Ponchet",
    "away": "Joanna Garland",
    "p": [
-    0.442,
-    0.558
+    0.443,
+    0.557
    ],
    "pick": 1,
    "elo": [
     1533,
-    1573
+    1572
    ],
    "n": [
     4,
@@ -72,13 +72,13 @@
    "home": "Jenny Lim",
    "away": "Zhang Shuai",
    "p": [
-    0.5,
-    0.5
+    0.501,
+    0.499
    ],
-   "pick": 1,
+   "pick": 0,
    "elo": [
     1523,
-    1523
+    1522
    ],
    "n": [
     3,
@@ -94,12 +94,12 @@
    "home": "Alice Tubello",
    "away": "Ekaterina Alexandrova",
    "p": [
-    0.535,
-    0.465
+    0.536,
+    0.464
    ],
    "pick": 0,
    "elo": [
-    1611,
+    1612,
     1587
    ],
    "n": [
