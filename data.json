@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22 14:58 UTC",
+ "updated": "2026-12-23 01:22 UTC",
  "info": [
-  "Ligas nacionales (football-data.co.uk): 3 partidos en el rango",
+  "Ligas nacionales (football-data.co.uk): 1 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Europa League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Conference League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -14,337 +14,12 @@
   "Clasificación Mundial (UEFA): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Clasificación Mundial (CONMEBOL): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Selecciones: 0 partidos (0 resultados usados)",
-  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260225-20260306",
-  "ATP: 0 partidos (2000 resultados usados)",
+  "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260226-20260307",
+  "ATP: 0 partidos (1961 resultados usados)",
   "WTA: 0 partidos (3202 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "league": "Primeira Liga",
-   "date": "2026-12-22",
-   "time": "19:45",
-   "home": "Sp Braga",
-   "away": "Academico Viseu",
-   "p": [
-    0.476,
-    0.239,
-    0.284
-   ],
-   "pick": 0,
-   "goals": {
-    "exp": 2.94,
-    "o25": 0.564,
-    "btts": 0.583
-   },
-   "tbl": {
-    "goles": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.816,
-      0.504,
-      0.24
-     ],
-     "a": [
-      0.715,
-      0.357,
-      0.133
-     ],
-     "tl": [
-      1.5,
-      2.5,
-      3.5
-     ],
-     "t": [
-      0.792,
-      0.564,
-      0.34
-     ]
-    },
-    "remates": {
-     "lines": [
-      1.5,
-      2.5,
-      3.5,
-      4.5
-     ],
-     "h": [
-      0.974,
-      0.913,
-      0.801,
-      0.646
-     ],
-     "a": [
-      0.809,
-      0.59,
-      0.366,
-      0.195
-     ],
-     "tl": [
-      6.5,
-      8.5,
-      10.5
-     ],
-     "t": [
-      0.752,
-      0.488,
-      0.246
-     ]
-    },
-    "tarjetas": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.849,
-      0.564,
-      0.294
-     ],
-     "a": [
-      0.982,
-      0.909,
-      0.763
-     ],
-     "tl": [
-      2.5,
-      3.5,
-      4.5
-     ],
-     "t": [
-      0.933,
-      0.84,
-      0.701
-     ]
-    }
-   },
-   "sot": {
-    "home": 5.5,
-    "away": 3.1,
-    "o85": 0.488
-   },
-   "cards": {
-    "home": 1.9,
-    "away": 4.0,
-    "o35": 0.84,
-    "o45": 0.701
-   },
-   "odds": {
-    "books": {
-     "Bet365": [
-      1.45,
-      4.5,
-      6.5
-     ],
-     "Betway": [
-      1.46,
-      4.6,
-      6.0
-     ]
-    },
-    "best": [
-     1.48,
-     4.75,
-     7.1
-    ],
-    "ev": [
-     -0.295,
-     0.136,
-     1.019
-    ]
-   },
-   "value": [
-    1,
-    2
-   ],
-   "ou": {
-    "books": {
-     "Bet365": [
-      1.65,
-      2.2
-     ],
-     "BFE": [
-      1.7,
-      2.4
-     ]
-    },
-    "best": [
-     1.7,
-     2.4
-    ],
-    "ev": [
-     -0.041,
-     0.046
-    ]
-   }
-  },
-  {
-   "league": "Primeira Liga",
-   "date": "2026-12-22",
-   "time": "21:45",
-   "home": "Sp Lisbon",
-   "away": "Estoril",
-   "p": [
-    0.808,
-    0.118,
-    0.074
-   ],
-   "pick": 0,
-   "goals": {
-    "exp": 3.97,
-    "o25": 0.757,
-    "btts": 0.559
-   },
-   "tbl": {
-    "goles": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.954,
-      0.814,
-      0.597
-     ],
-     "a": [
-      0.586,
-      0.22,
-      0.06
-     ],
-     "tl": [
-      1.5,
-      2.5,
-      3.5
-     ],
-     "t": [
-      0.906,
-      0.757,
-      0.561
-     ]
-    },
-    "remates": {
-     "lines": [
-      1.5,
-      2.5,
-      3.5,
-      4.5
-     ],
-     "h": [
-      0.992,
-      0.968,
-      0.913,
-      0.819
-     ],
-     "a": [
-      0.775,
-      0.539,
-      0.316,
-      0.158
-     ],
-     "tl": [
-      6.5,
-      8.5,
-      10.5
-     ],
-     "t": [
-      0.853,
-      0.638,
-      0.385
-     ]
-    },
-    "tarjetas": {
-     "lines": [
-      0.5,
-      1.5,
-      2.5
-     ],
-     "h": [
-      0.866,
-      0.598,
-      0.327
-     ],
-     "a": [
-      0.921,
-      0.721,
-      0.466
-     ],
-     "tl": [
-      2.5,
-      3.5,
-      4.5
-     ],
-     "t": [
-      0.832,
-      0.666,
-      0.478
-     ]
-    }
-   },
-   "sot": {
-    "home": 6.9,
-    "away": 2.8,
-    "o85": 0.638
-   },
-   "cards": {
-    "home": 2.0,
-    "away": 2.5,
-    "o35": 0.666,
-    "o45": 0.478
-   },
-   "odds": {
-    "books": {
-     "Bet365": [
-      1.15,
-      7.0,
-      13.0
-     ],
-     "Betway": [
-      1.2,
-      7.5,
-      10.5
-     ]
-    },
-    "best": [
-     1.2,
-     8.5,
-     16.0
-    ],
-    "ev": [
-     -0.03,
-     0.001,
-     0.182
-    ]
-   },
-   "value": [
-    2
-   ],
-   "ou": {
-    "books": {
-     "Bet365": [
-      1.36,
-      3.1
-     ],
-     "BFE": [
-      1.4,
-      3.35
-     ]
-    },
-    "best": [
-     1.4,
-     3.35
-    ],
-    "ev": [
-     0.06,
-     -0.186
-    ]
-   }
-  },
   {
    "league": "Super League griega",
    "date": "2026-12-23",
@@ -385,7 +60,7 @@
       3.5
      ],
      "t": [
-      0.578,
+      0.579,
       0.308,
       0.133
      ]
@@ -405,8 +80,8 @@
      ],
      "a": [
       0.729,
-      0.476,
-      0.259,
+      0.477,
+      0.26,
       0.12
      ],
      "tl": [
@@ -415,7 +90,7 @@
       10.5
      ],
      "t": [
-      0.553,
+      0.554,
       0.274,
       0.1
      ]
@@ -479,7 +154,7 @@
     ],
     "ev": [
      -0.143,
-     0.097,
+     0.096,
      0.006
     ]
    },
