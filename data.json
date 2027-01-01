@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 00:30 UTC",
+ "updated": "2027-01-01 08:13 UTC",
  "info": [
   "Ligas nacionales (football-data.co.uk): 72 partidos en el rango",
   "Champions League: no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
@@ -15,539 +15,11 @@
   "Clasificación Mundial (CONMEBOL): no disponible (HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\)",
   "Selecciones: 0 partidos (0 resultados usados)",
   "nba: error HTTP 400 b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\xff\\xaaVJ\\xceOIU\\xb2210\\xd0Q\\xcaM-.NL\\x07\\xf2\\x94\\xdc\\x123sRS\\x14J\\xf2\\x15\\xd2SK\\x14R\\xcbR\\xf3J\\x8a\\x15R\\xf3R\\n\\xf23\\xf3J\\xf4\\x94j\\x01\\x00\\x00\\x00\\xff\\xff\\x03\\x00\\xa0,\\x03\\xe47\\x00\\x00\\x00' url=https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260307-20260316",
-  "ATP: 12 partidos (1582 resultados usados)",
-  "WTA: 12 partidos (2627 resultados usados)",
+  "ATP: 41 partidos (1594 resultados usados)",
+  "WTA: 41 partidos (2639 resultados usados)",
   "Nations League (lista manual): 0 partidos añadidos"
  ],
  "matches": [
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Maddison Inglis",
-   "away": "Aliaksandra Sasnovich",
-   "p": [
-    0.501,
-    0.499
-   ],
-   "pick": 0,
-   "elo": [
-    1516,
-    1515
-   ],
-   "n": [
-    5,
-    7
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Kristina Liutova",
-   "away": "Lizette Cabrera",
-   "p": [
-    0.546,
-    0.454
-   ],
-   "pick": 0,
-   "elo": [
-    1532,
-    1500
-   ],
-   "n": [
-    4,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Kayla Day",
-   "away": "Jodie Burrage",
-   "p": [
-    0.519,
-    0.481
-   ],
-   "pick": 0,
-   "elo": [
-    1498,
-    1485
-   ],
-   "n": [
-    4,
-    3
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Maddison Inglis",
-   "away": "Aliaksandra Sasnovich",
-   "p": [
-    0.33,
-    0.67
-   ],
-   "pick": 1,
-   "elo": [
-    1490,
-    1613
-   ],
-   "n": [
-    9,
-    25
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Kristina Liutova",
-   "away": "Lizette Cabrera",
-   "p": [
-    0.629,
-    0.371
-   ],
-   "pick": 0,
-   "elo": [
-    1532,
-    1440
-   ],
-   "n": [
-    4,
-    6
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "01:05",
-   "home": "Kayla Day",
-   "away": "Jodie Burrage",
-   "p": [
-    0.511,
-    0.489
-   ],
-   "pick": 0,
-   "elo": [
-    1476,
-    1468
-   ],
-   "n": [
-    13,
-    4
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "01:10",
-   "home": "Irina-Camelia Begu-Crivoi",
-   "away": "Anastasia Zakharova",
-   "p": [
-    0.544,
-    0.456
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1469
-   ],
-   "n": [
-    0,
-    4
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "01:10",
-   "home": "Irina-Camelia Begu-Crivoi",
-   "away": "Anastasia Zakharova",
-   "p": [
-    0.541,
-    0.459
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1472
-   ],
-   "n": [
-    0,
-    18
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Rebecca Sramkova",
-   "away": "Polina Kudermetova",
-   "p": [
-    0.451,
-    0.549
-   ],
-   "pick": 1,
-   "elo": [
-    1468,
-    1502
-   ],
-   "n": [
-    4,
-    6
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Lucia Bronzetti",
-   "away": "Tahlia Kokkinis",
-   "p": [
-    0.499,
-    0.501
-   ],
-   "pick": 1,
-   "elo": [
-    1499,
-    1500
-   ],
-   "n": [
-    2,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Noma Noha Akugue",
-   "away": "Anastasiia Sobolieva",
-   "p": [
-    0.5,
-    0.5
-   ],
-   "pick": 0,
-   "elo": [
-    1484,
-    1484
-   ],
-   "n": [
-    1,
-    1
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Olivia Gadecki",
-   "away": "Oleksandra Oliynykova",
-   "p": [
-    0.523,
-    0.477
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1484
-   ],
-   "n": [
-    0,
-    5
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Rebecca Sramkova",
-   "away": "Polina Kudermetova",
-   "p": [
-    0.514,
-    0.486
-   ],
-   "pick": 0,
-   "elo": [
-    1525,
-    1515
-   ],
-   "n": [
-    11,
-    16
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Lucia Bronzetti",
-   "away": "Tahlia Kokkinis",
-   "p": [
-    0.467,
-    0.533
-   ],
-   "pick": 1,
-   "elo": [
-    1477,
-    1500
-   ],
-   "n": [
-    16,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Noma Noha Akugue",
-   "away": "Anastasiia Sobolieva",
-   "p": [
-    0.649,
-    0.351
-   ],
-   "pick": 0,
-   "elo": [
-    1591,
-    1485
-   ],
-   "n": [
-    25,
-    9
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "02:30",
-   "home": "Olivia Gadecki",
-   "away": "Oleksandra Oliynykova",
-   "p": [
-    0.578,
-    0.422
-   ],
-   "pick": 0,
-   "elo": [
-    1500,
-    1445
-   ],
-   "n": [
-    0,
-    14
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Storm Hunter",
-   "away": "Zhang Shuai",
-   "p": [
-    0.6,
-    0.4
-   ],
-   "pick": 0,
-   "elo": [
-    1555,
-    1484
-   ],
-   "n": [
-    8,
-    3
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Elizara Yaneva",
-   "away": "Mia Wan",
-   "p": [
-    0.477,
-    0.523
-   ],
-   "pick": 1,
-   "elo": [
-    1484,
-    1500
-   ],
-   "n": [
-    1,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Katarzyna Kawa",
-   "away": "Jil Teichmann",
-   "p": [
-    0.481,
-    0.519
-   ],
-   "pick": 1,
-   "elo": [
-    1487,
-    1500
-   ],
-   "n": [
-    5,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "ATP",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Teodora Kostovic",
-   "away": "Maria Timofeeva",
-   "p": [
-    0.493,
-    0.507
-   ],
-   "pick": 1,
-   "elo": [
-    1484,
-    1489
-   ],
-   "n": [
-    1,
-    5
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Storm Hunter",
-   "away": "Zhang Shuai",
-   "p": [
-    0.529,
-    0.471
-   ],
-   "pick": 0,
-   "elo": [
-    1543,
-    1523
-   ],
-   "n": [
-    9,
-    16
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Elizara Yaneva",
-   "away": "Mia Wan",
-   "p": [
-    0.573,
-    0.427
-   ],
-   "pick": 0,
-   "elo": [
-    1551,
-    1500
-   ],
-   "n": [
-    14,
-    0
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Katarzyna Kawa",
-   "away": "Jil Teichmann",
-   "p": [
-    0.5,
-    0.5
-   ],
-   "pick": 0,
-   "elo": [
-    1504,
-    1504
-   ],
-   "n": [
-    15,
-    8
-   ],
-   "value": []
-  },
-  {
-   "cat": "tenis",
-   "league": "WTA",
-   "date": "2027-01-01",
-   "time": "04:00",
-   "home": "Teodora Kostovic",
-   "away": "Maria Timofeeva",
-   "p": [
-    0.512,
-    0.488
-   ],
-   "pick": 0,
-   "elo": [
-    1570,
-    1562
-   ],
-   "n": [
-    23,
-    19
-   ],
-   "value": []
-  },
   {
    "league": "Championship",
    "date": "2027-01-01",
@@ -2651,6 +2123,798 @@
      0.019
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Ekaterine Gorgodze",
+   "away": "Mary Stoiana",
+   "p": [
+    0.462,
+    0.538
+   ],
+   "pick": 1,
+   "elo": [
+    1515,
+    1542
+   ],
+   "n": [
+    3,
+    7
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Anna Siskova",
+   "away": "Anna-Lena Friedsam",
+   "p": [
+    0.498,
+    0.502
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1501
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Elyse Tse",
+   "away": "Guiomar Maristany Zuleta De Reales",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1500
+   ],
+   "n": [
+    0,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Ekaterine Gorgodze",
+   "away": "Mary Stoiana",
+   "p": [
+    0.397,
+    0.603
+   ],
+   "pick": 1,
+   "elo": [
+    1498,
+    1571
+   ],
+   "n": [
+    14,
+    19
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Anna Siskova",
+   "away": "Anna-Lena Friedsam",
+   "p": [
+    0.458,
+    0.542
+   ],
+   "pick": 1,
+   "elo": [
+    1467,
+    1496
+   ],
+   "n": [
+    4,
+    10
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "home": "Elyse Tse",
+   "away": "Guiomar Maristany Zuleta De Reales",
+   "p": [
+    0.325,
+    0.675
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1627
+   ],
+   "n": [
+    0,
+    26
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Veronika Erjavec",
+   "away": "Elizabeth Mandlik",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1469,
+    1469
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Yeonwoo Ku",
+   "away": "Julia Grabher",
+   "p": [
+    0.544,
+    0.456
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1470
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Mai Hontama",
+   "away": "Irene Burillo",
+   "p": [
+    0.543,
+    0.457
+   ],
+   "pick": 0,
+   "elo": [
+    1514,
+    1484
+   ],
+   "n": [
+    5,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Veronika Erjavec",
+   "away": "Elizabeth Mandlik",
+   "p": [
+    0.525,
+    0.475
+   ],
+   "pick": 0,
+   "elo": [
+    1536,
+    1519
+   ],
+   "n": [
+    14,
+    12
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Yeonwoo Ku",
+   "away": "Julia Grabher",
+   "p": [
+    0.387,
+    0.613
+   ],
+   "pick": 1,
+   "elo": [
+    1503,
+    1582
+   ],
+   "n": [
+    4,
+    24
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "00:30",
+   "home": "Mai Hontama",
+   "away": "Irene Burillo",
+   "p": [
+    0.404,
+    0.596
+   ],
+   "pick": 1,
+   "elo": [
+    1487,
+    1554
+   ],
+   "n": [
+    13,
+    20
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "01:00",
+   "home": "Noma Noha Akugue",
+   "away": "Olivia Gadecki",
+   "p": [
+    0.478,
+    0.522
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1515
+   ],
+   "n": [
+    2,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "01:00",
+   "home": "Lizette Cabrera",
+   "away": "Aliaksandra Sasnovich",
+   "p": [
+    0.48,
+    0.52
+   ],
+   "pick": 1,
+   "elo": [
+    1517,
+    1531
+   ],
+   "n": [
+    1,
+    8
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "01:00",
+   "home": "Noma Noha Akugue",
+   "away": "Olivia Gadecki",
+   "p": [
+    0.626,
+    0.374
+   ],
+   "pick": 0,
+   "elo": [
+    1603,
+    1513
+   ],
+   "n": [
+    26,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "01:00",
+   "home": "Lizette Cabrera",
+   "away": "Aliaksandra Sasnovich",
+   "p": [
+    0.281,
+    0.719
+   ],
+   "pick": 1,
+   "elo": [
+    1460,
+    1623
+   ],
+   "n": [
+    7,
+    26
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Nadia Podoroska",
+   "away": "Robin Montgomery",
+   "p": [
+    0.447,
+    0.553
+   ],
+   "pick": 1,
+   "elo": [
+    1502,
+    1539
+   ],
+   "n": [
+    4,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Monique Barry",
+   "away": "Oksana Selekhmeteva",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1500
+   ],
+   "n": [
+    0,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Ayla Aksu Kahraman",
+   "away": "Caroline Dolehide",
+   "p": [
+    0.524,
+    0.476
+   ],
+   "pick": 0,
+   "elo": [
+    1485,
+    1469
+   ],
+   "n": [
+    1,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Nadia Podoroska",
+   "away": "Robin Montgomery",
+   "p": [
+    0.516,
+    0.484
+   ],
+   "pick": 0,
+   "elo": [
+    1554,
+    1542
+   ],
+   "n": [
+    18,
+    15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Monique Barry",
+   "away": "Oksana Selekhmeteva",
+   "p": [
+    0.462,
+    0.538
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1526
+   ],
+   "n": [
+    0,
+    20
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "02:00",
+   "home": "Ayla Aksu Kahraman",
+   "away": "Caroline Dolehide",
+   "p": [
+    0.59,
+    0.41
+   ],
+   "pick": 0,
+   "elo": [
+    1564,
+    1501
+   ],
+   "n": [
+    13,
+    6
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "home": "Lucia Bronzetti",
+   "away": "Rebecca Sramkova",
+   "p": [
+    0.543,
+    0.457
+   ],
+   "pick": 0,
+   "elo": [
+    1515,
+    1486
+   ],
+   "n": [
+    3,
+    5
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "home": "Kayla Day",
+   "away": "Irina-Camelia Begu-Crivoi",
+   "p": [
+    0.498,
+    0.502
+   ],
+   "pick": 1,
+   "elo": [
+    1513,
+    1515
+   ],
+   "n": [
+    5,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "home": "Lucia Bronzetti",
+   "away": "Rebecca Sramkova",
+   "p": [
+    0.434,
+    0.566
+   ],
+   "pick": 1,
+   "elo": [
+    1494,
+    1540
+   ],
+   "n": [
+    17,
+    12
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "home": "Kayla Day",
+   "away": "Irina-Camelia Begu-Crivoi",
+   "p": [
+    0.467,
+    0.533
+   ],
+   "pick": 1,
+   "elo": [
+    1492,
+    1515
+   ],
+   "n": [
+    14,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Sara Sorribes Tormo",
+   "away": "Lisa Pigato",
+   "p": [
+    0.523,
+    0.477
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1484
+   ],
+   "n": [
+    0,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Gabriela Knutson",
+   "away": "Aishi Das",
+   "p": [
+    0.54,
+    0.46
+   ],
+   "pick": 0,
+   "elo": [
+    1528,
+    1500
+   ],
+   "n": [
+    4,
+    0
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Emiliana Arango",
+   "away": "Justina Mikulskyte",
+   "p": [
+    0.517,
+    0.483
+   ],
+   "pick": 0,
+   "elo": [
+    1512,
+    1500
+   ],
+   "n": [
+    5,
+    0
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Sara Sorribes Tormo",
+   "away": "Lisa Pigato",
+   "p": [
+    0.387,
+    0.613
+   ],
+   "pick": 1,
+   "elo": [
+    1484,
+    1564
+   ],
+   "n": [
+    13,
+    15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Gabriela Knutson",
+   "away": "Aishi Das",
+   "p": [
+    0.644,
+    0.356
+   ],
+   "pick": 0,
+   "elo": [
+    1603,
+    1500
+   ],
+   "n": [
+    22,
+    0
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "03:30",
+   "home": "Emiliana Arango",
+   "away": "Justina Mikulskyte",
+   "p": [
+    0.376,
+    0.624
+   ],
+   "pick": 1,
+   "elo": [
+    1428,
+    1516
+   ],
+   "n": [
+    13,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "04:00",
+   "home": "Jil Teichmann",
+   "away": "Maria Timofeeva",
+   "p": [
+    0.516,
+    0.484
+   ],
+   "pick": 0,
+   "elo": [
+    1515,
+    1504
+   ],
+   "n": [
+    1,
+    6
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-02",
+   "time": "04:00",
+   "home": "Elizara Yaneva",
+   "away": "Zhang Shuai",
+   "p": [
+    0.496,
+    0.504
+   ],
+   "pick": 1,
+   "elo": [
+    1501,
+    1503
+   ],
+   "n": [
+    2,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "04:00",
+   "home": "Jil Teichmann",
+   "away": "Maria Timofeeva",
+   "p": [
+    0.417,
+    0.583
+   ],
+   "pick": 1,
+   "elo": [
+    1520,
+    1578
+   ],
+   "n": [
+    9,
+    20
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-02",
+   "time": "04:00",
+   "home": "Elizara Yaneva",
+   "away": "Zhang Shuai",
+   "p": [
+    0.535,
+    0.465
+   ],
+   "pick": 0,
+   "elo": [
+    1565,
+    1540
+   ],
+   "n": [
+    15,
+    17
+   ],
+   "value": []
   },
   {
    "league": "Serie A",
@@ -7494,6 +7758,314 @@
    }
   },
   {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Kimberly Birrell",
+   "away": "Ashlyn Krueger",
+   "p": [
+    0.519,
+    0.481
+   ],
+   "pick": 0,
+   "elo": [
+    1486,
+    1473
+   ],
+   "n": [
+    5,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Magdalena Frech",
+   "away": "Nikola Bartunkova",
+   "p": [
+    0.399,
+    0.601
+   ],
+   "pick": 1,
+   "elo": [
+    1498,
+    1570
+   ],
+   "n": [
+    6,
+    10
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Daria Kasatkina",
+   "away": "Kamilla Rakhimova",
+   "p": [
+    0.391,
+    0.609
+   ],
+   "pick": 1,
+   "elo": [
+    1454,
+    1531
+   ],
+   "n": [
+    3,
+    8
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Elena-Gabriela Ruse",
+   "away": "Alycia Parks",
+   "p": [
+    0.555,
+    0.445
+   ],
+   "pick": 0,
+   "elo": [
+    1490,
+    1452
+   ],
+   "n": [
+    5,
+    3
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Cristina Bucsa",
+   "away": "Emerson Jones",
+   "p": [
+    0.555,
+    0.445
+   ],
+   "pick": 0,
+   "elo": [
+    1507,
+    1469
+   ],
+   "n": [
+    6,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Otto Virtanen",
+   "away": "Borna Gojo",
+   "p": [
+    0.398,
+    0.602
+   ],
+   "pick": 1,
+   "elo": [
+    1483,
+    1555
+   ],
+   "n": [
+    7,
+    10
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Casey Hoole",
+   "away": "Ethan Quinn",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1500
+   ],
+   "n": [
+    0,
+    0
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Kimberly Birrell",
+   "away": "Ashlyn Krueger",
+   "p": [
+    0.453,
+    0.547
+   ],
+   "pick": 1,
+   "elo": [
+    1515,
+    1548
+   ],
+   "n": [
+    15,
+    16
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Magdalena Frech",
+   "away": "Nikola Bartunkova",
+   "p": [
+    0.41,
+    0.59
+   ],
+   "pick": 1,
+   "elo": [
+    1502,
+    1566
+   ],
+   "n": [
+    14,
+    17
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Daria Kasatkina",
+   "away": "Kamilla Rakhimova",
+   "p": [
+    0.37,
+    0.63
+   ],
+   "pick": 1,
+   "elo": [
+    1474,
+    1566
+   ],
+   "n": [
+    11,
+    22
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Elena-Gabriela Ruse",
+   "away": "Alycia Parks",
+   "p": [
+    0.477,
+    0.523
+   ],
+   "pick": 1,
+   "elo": [
+    1489,
+    1505
+   ],
+   "n": [
+    9,
+    19
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Cristina Bucsa",
+   "away": "Emerson Jones",
+   "p": [
+    0.51,
+    0.49
+   ],
+   "pick": 0,
+   "elo": [
+    1504,
+    1497
+   ],
+   "n": [
+    16,
+    17
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Otto Virtanen",
+   "away": "Borna Gojo",
+   "p": [
+    0.498,
+    0.502
+   ],
+   "pick": 1,
+   "elo": [
+    1499,
+    1500
+   ],
+   "n": [
+    6,
+    2
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-03",
+   "time": "06:00",
+   "home": "Casey Hoole",
+   "away": "Ethan Quinn",
+   "p": [
+    0.5,
+    0.5
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1500
+   ],
+   "n": [
+    0,
+    0
+   ],
+   "value": []
+  },
+  {
    "league": "Serie A",
    "date": "2027-01-03",
    "time": "12:30",
@@ -11534,6 +12106,710 @@
      0.342
     ]
    }
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Zeynep Sonmez",
+   "away": "Peyton Stearns",
+   "p": [
+    0.501,
+    0.499
+   ],
+   "pick": 0,
+   "elo": [
+    1473,
+    1472
+   ],
+   "n": [
+    4,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Katie Boulter",
+   "away": "Tatjana Maria",
+   "p": [
+    0.502,
+    0.498
+   ],
+   "pick": 0,
+   "elo": [
+    1500,
+    1499
+   ],
+   "n": [
+    6,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Liudmila Samsonova",
+   "away": "Ann Li",
+   "p": [
+    0.438,
+    0.562
+   ],
+   "pick": 1,
+   "elo": [
+    1486,
+    1529
+   ],
+   "n": [
+    5,
+    8
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Anhelina Kalinina",
+   "away": "Jasmine Paolini",
+   "p": [
+    0.452,
+    0.548
+   ],
+   "pick": 1,
+   "elo": [
+    1469,
+    1502
+   ],
+   "n": [
+    4,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Sara Bejlek",
+   "away": "Ekaterina Alexandrova",
+   "p": [
+    0.48,
+    0.52
+   ],
+   "pick": 1,
+   "elo": [
+    1541,
+    1555
+   ],
+   "n": [
+    9,
+    9
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Adolfo Daniel Vallejo",
+   "away": "Alexander Zverev",
+   "p": [
+    0.237,
+    0.763
+   ],
+   "pick": 1,
+   "elo": [
+    1484,
+    1687
+   ],
+   "n": [
+    20,
+    28
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Sebastian Baez",
+   "away": "Nuno Borges",
+   "p": [
+    0.319,
+    0.681
+   ],
+   "pick": 1,
+   "elo": [
+    1419,
+    1551
+   ],
+   "n": [
+    14,
+    17
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Alexei Popyrin",
+   "away": "Taylor Fritz",
+   "p": [
+    0.26,
+    0.74
+   ],
+   "pick": 1,
+   "elo": [
+    1487,
+    1669
+   ],
+   "n": [
+    3,
+    26
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Daniil Medvedev",
+   "away": "Denis Shapovalov",
+   "p": [
+    0.673,
+    0.327
+   ],
+   "pick": 0,
+   "elo": [
+    1660,
+    1535
+   ],
+   "n": [
+    33,
+    15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Ignacio Buse",
+   "away": "Ugo Humbert",
+   "p": [
+    0.572,
+    0.428
+   ],
+   "pick": 0,
+   "elo": [
+    1536,
+    1485
+   ],
+   "n": [
+    14,
+    11
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Arthur Rinderknech",
+   "away": "Quentin Halys",
+   "p": [
+    0.466,
+    0.534
+   ],
+   "pick": 1,
+   "elo": [
+    1488,
+    1512
+   ],
+   "n": [
+    9,
+    18
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Jaime Faria",
+   "away": "Diego Dedura",
+   "p": [
+    0.49,
+    0.51
+   ],
+   "pick": 1,
+   "elo": [
+    1477,
+    1484
+   ],
+   "n": [
+    18,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Learner Tien",
+   "away": "Tomas Machac",
+   "p": [
+    0.517,
+    0.483
+   ],
+   "pick": 0,
+   "elo": [
+    1516,
+    1504
+   ],
+   "n": [
+    13,
+    18
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Adrian Mannarino",
+   "away": "Facundo Diaz Acosta",
+   "p": [
+    0.587,
+    0.413
+   ],
+   "pick": 0,
+   "elo": [
+    1536,
+    1475
+   ],
+   "n": [
+    24,
+    4
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "James Duckworth",
+   "away": "Brandon Nakashima",
+   "p": [
+    0.449,
+    0.551
+   ],
+   "pick": 1,
+   "elo": [
+    1471,
+    1507
+   ],
+   "n": [
+    17,
+    15
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "ATP",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Alex de Minaur",
+   "away": "Thiago Agustin Tirante",
+   "p": [
+    0.631,
+    0.369
+   ],
+   "pick": 0,
+   "elo": [
+    1614,
+    1521
+   ],
+   "n": [
+    20,
+    19
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Zeynep Sonmez",
+   "away": "Peyton Stearns",
+   "p": [
+    0.54,
+    0.46
+   ],
+   "pick": 0,
+   "elo": [
+    1519,
+    1491
+   ],
+   "n": [
+    16,
+    11
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Katie Boulter",
+   "away": "Tatjana Maria",
+   "p": [
+    0.478,
+    0.522
+   ],
+   "pick": 1,
+   "elo": [
+    1521,
+    1536
+   ],
+   "n": [
+    13,
+    14
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Liudmila Samsonova",
+   "away": "Ann Li",
+   "p": [
+    0.35,
+    0.65
+   ],
+   "pick": 1,
+   "elo": [
+    1473,
+    1580
+   ],
+   "n": [
+    14,
+    21
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Anhelina Kalinina",
+   "away": "Jasmine Paolini",
+   "p": [
+    0.413,
+    0.587
+   ],
+   "pick": 1,
+   "elo": [
+    1448,
+    1509
+   ],
+   "n": [
+    8,
+    10
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Sara Bejlek",
+   "away": "Ekaterina Alexandrova",
+   "p": [
+    0.377,
+    0.623
+   ],
+   "pick": 1,
+   "elo": [
+    1536,
+    1624
+   ],
+   "n": [
+    15,
+    21
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Adolfo Daniel Vallejo",
+   "away": "Alexander Zverev",
+   "p": [
+    0.33,
+    0.67
+   ],
+   "pick": 1,
+   "elo": [
+    1498,
+    1622
+   ],
+   "n": [
+    4,
+    13
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Sebastian Baez",
+   "away": "Nuno Borges",
+   "p": [
+    0.463,
+    0.537
+   ],
+   "pick": 1,
+   "elo": [
+    1469,
+    1495
+   ],
+   "n": [
+    4,
+    6
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Alexei Popyrin",
+   "away": "Taylor Fritz",
+   "p": [
+    0.417,
+    0.583
+   ],
+   "pick": 1,
+   "elo": [
+    1487,
+    1545
+   ],
+   "n": [
+    3,
+    7
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Daniil Medvedev",
+   "away": "Denis Shapovalov",
+   "p": [
+    0.569,
+    0.431
+   ],
+   "pick": 0,
+   "elo": [
+    1563,
+    1515
+   ],
+   "n": [
+    10,
+    5
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Ignacio Buse",
+   "away": "Ugo Humbert",
+   "p": [
+    0.478,
+    0.522
+   ],
+   "pick": 1,
+   "elo": [
+    1471,
+    1486
+   ],
+   "n": [
+    4,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Arthur Rinderknech",
+   "away": "Quentin Halys",
+   "p": [
+    0.468,
+    0.532
+   ],
+   "pick": 1,
+   "elo": [
+    1502,
+    1524
+   ],
+   "n": [
+    4,
+    8
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Jaime Faria",
+   "away": "Diego Dedura",
+   "p": [
+    0.596,
+    0.404
+   ],
+   "pick": 0,
+   "elo": [
+    1552,
+    1484
+   ],
+   "n": [
+    8,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Learner Tien",
+   "away": "Tomas Machac",
+   "p": [
+    0.579,
+    0.421
+   ],
+   "pick": 0,
+   "elo": [
+    1516,
+    1461
+   ],
+   "n": [
+    7,
+    5
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Adrian Mannarino",
+   "away": "Facundo Diaz Acosta",
+   "p": [
+    0.503,
+    0.497
+   ],
+   "pick": 0,
+   "elo": [
+    1487,
+    1485
+   ],
+   "n": [
+    5,
+    1
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "James Duckworth",
+   "away": "Brandon Nakashima",
+   "p": [
+    0.435,
+    0.565
+   ],
+   "pick": 1,
+   "elo": [
+    1500,
+    1545
+   ],
+   "n": [
+    4,
+    7
+   ],
+   "value": []
+  },
+  {
+   "cat": "tenis",
+   "league": "WTA",
+   "date": "2027-01-04",
+   "time": "06:00",
+   "home": "Alex de Minaur",
+   "away": "Thiago Agustin Tirante",
+   "p": [
+    0.577,
+    0.423
+   ],
+   "pick": 0,
+   "elo": [
+    1564,
+    1510
+   ],
+   "n": [
+    10,
+    7
+   ],
+   "value": []
   },
   {
    "league": "LaLiga 2",
